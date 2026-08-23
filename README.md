@@ -1,16 +1,61 @@
-# React + Vite
+# 📝 Todo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive **Todo List application** built with React.js that helps users organize and manage their daily tasks through a clean and intuitive interface.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+* ➕ **Add Tasks** — Create new tasks quickly.
+* ✏️ **Edit Tasks** — Update existing tasks.
+* ✅ **Complete Tasks** — Mark tasks as completed.
+* 🗑️ **Delete Tasks** — Remove tasks when no longer needed.
+* 📋 **Task Management** — Easily track daily activities.
+* 📱 **Responsive UI** — Optimized for different screen sizes.
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **React.js**
+* **JavaScript**
+* **Tailwind CSS**
+* **Git & GitHub**
 
-## Expanding the ESLint configuration
+## 🚀 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Clone the repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd Todo-App
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Start the development server
+
+```bash
+npm run dev
+```
+
+## 🌐 Live Demo
+
+View Live Demo: https://todo-app-nine-inky-30.vercel.app/
+
+## 📌 Key Highlights
+
+* Built a functional task management application using **React.js**.
+* Implemented add, edit, complete, and delete functionality.
+* Used React state management to handle task updates dynamically.
+* Created reusable components for a maintainable codebase.
+* Designed a clean and responsive user interface.
+
+## 👨‍💻 Author
+
+**Pavitr Saini**
+Frontend Developer | React.js | Next.js
+
+---
+
+⭐ If you like this project, consider giving the repository a star!
